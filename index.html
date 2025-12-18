@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensorika O'quv Markazi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-left">
+    <div class="logo">
+        <img src="https://sensorika.uz/templates/Default/images/logo.png" alt="Sensorika Logo" class="nav-logo-img">
+    </div>
+</div>
+        <div class="nav-center" id="searchArea">
+            <div class="search-bar">
+                <input type="text" placeholder="Izlash...">
+            </div>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="blue-txt">O'qimoqchiman!</a>
+            <a href="#" id="authLink" class="red-txt">SHAXSIY KABINET</a>
+        </div>
+    </nav>
+
+    <div id="loginView" class="auth-panel" style="display: none;">
+        <div class="login-box">
+            <h2>Tizimga kirish</h2>
+            <div class="field">
+                <label>User</label>
+                <input type="text" id="uName">
+            </div>
+            <div class="field">
+                <label>Password</label>
+                <input type="password" id="uPass">
+            </div>
+            <button id="entryBtn" class="primary-btn">Kirish</button>
+            <button id="exitBtn" class="secondary-btn">Orqaga</button>
+        </div>
+    </div>
+
+    <main id="mainView" class="content">
+        <div class="top-row">
+            <h1>Top o'quvchilarimiz</h1>
+            <button class="primary-btn">Barcha o'quvchilar</button>
+        </div>
+        <div id="gridBox" class="student-grid"></div>
+    </main>
+
+    <script src="js.js"></script>
+</body>
+</html>
